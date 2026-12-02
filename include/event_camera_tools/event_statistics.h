@@ -63,7 +63,7 @@ public:
     count_[1].resize(w * h, 0);
   }
   void setMaxDeltaTime(uint64_t dt) { max_delta_time_ = dt; }
-  const auto getNumEvents() const { return (num_events_); }
+  auto getNumEvents() const { return (num_events_); }
   const auto & getBackwardTimes() const { return (backward_times_); }
   const auto & getJumpTimes() const { return (jump_times_); }
   int64_t getTimePassed() const { return (last_time_ - first_time_); }

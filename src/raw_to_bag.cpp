@@ -170,7 +170,6 @@ private:
   size_t numEvents_[2]{0, 0};
   event_camera_codecs::DecoderFactory<EventPacket, MessageUpdater> decoderFactory_;
   event_camera_codecs::Decoder<EventPacket, MessageUpdater> * decoder_;
-  bool hasValidRosTime_{false};
   ros_compat::Time startRosTime_;
   bool hasValidSensorTime_{false};
   uint64_t currentTime_{0};
